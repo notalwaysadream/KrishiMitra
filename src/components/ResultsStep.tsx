@@ -134,7 +134,7 @@ export function ResultsStep({
             Top 5 Recommended Crops
           </h2>
           <span className="text-xs text-[#52605B]">
-            38 Indian crops (22 ONNX ML + 16 ICAR)
+            Ranked across 38 Indian crops
           </span>
         </div>
 

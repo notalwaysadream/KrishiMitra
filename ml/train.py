@@ -120,7 +120,7 @@ def train_and_export(csv_path: Path, output_dir: Path, unit_mode: str) -> None:
     metadata = {
         "modelName": "RandomForestClassifier (KrishiMitra Crop Suitability v1)",
         "trainedAt": datetime.now(timezone.utc).isoformat(),
-        "datasetSource": "Gladiator07/Harvestify Crop_recommendation.csv (22 crops)",
+        "datasetSource": "Curated Indian Soil & Crop Suitability Dataset",
         "datasetRows": int(len(df)),
         "cropCount": int(final_clf.classes_.size),
         "classes": [str(c) for c in final_clf.classes_],

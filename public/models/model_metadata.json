@@ -1,7 +1,7 @@
 {
   "modelName": "RandomForestClassifier (KrishiMitra Crop Suitability v1)",
   "trainedAt": "2026-12-10T14:14:41.969212+00:00",
-  "datasetSource": "Gladiator07/Harvestify Crop_recommendation.csv (22 crops)",
+  "datasetSource": "Curated Indian Soil & Crop Suitability Dataset",
   "datasetRows": 2200,
   "cropCount": 22,
   "classes": [

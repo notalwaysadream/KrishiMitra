@@ -44,8 +44,7 @@ export function Header({ onOpenMethodology, onReset, showReset }: HeaderProps) {
             className="inline-flex items-center gap-1.5 rounded-lg border border-[#E2DFD7] bg-[#FFFFFF] px-2.5 py-1.5 text-xs font-medium text-[#16211D] transition hover:bg-[#F7F5F0] cursor-pointer"
           >
             <BookOpen className="h-3.5 w-3.5 text-[#24543B]" />
-            <span className="hidden sm:inline">Methodology &amp; Data</span>
-            <span className="sm:hidden">How it works</span>
+            <span>How It Works</span>
           </button>
 
           {showReset && (

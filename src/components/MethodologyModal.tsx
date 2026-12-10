@@ -25,7 +25,7 @@ export function MethodologyModal({ open, onClose }: MethodologyModalProps) {
     <div
       role="dialog"
       aria-modal="true"
-      aria-label="Methodology and Data Sources"
+      aria-label="How KrishiMitra Works"
       className="no-print fixed inset-0 z-50 flex items-end justify-center bg-[#16211D]/45 p-0 sm:items-center sm:p-4"
       onClick={onClose}
     >
@@ -36,10 +36,10 @@ export function MethodologyModal({ open, onClose }: MethodologyModalProps) {
         <div className="flex items-start justify-between gap-3 border-b border-[#E2DFD7] pb-3">
           <div>
             <h2 className="text-base font-semibold text-[#16211D]">
-              {BRAND.name} — Architecture &amp; Data Methodology
+              How {BRAND.name} Works
             </h2>
             <p className="text-xs text-[#52605B]">
-              Client-side ML + ICAR Agronomy • Zero server storage
+              On-device ML + ICAR Agronomy • Zero server storage
             </p>
           </div>
           <button
@@ -56,10 +56,10 @@ export function MethodologyModal({ open, onClose }: MethodologyModalProps) {
           <div>
             <h3 className="font-semibold text-[#24543B]">1. Digital Soil Health Card Parsing</h3>
             <p className="mt-1 text-[#52605B]">
-              Uploaded PDFs are read locally in browser memory using{" "}
+              Uploaded PDFs, CSVs, and JSON files are read locally in browser memory using{" "}
               <span className="font-mono text-[#16211D]">pdfjs-dist</span> with coordinate-based
-              table-row reconstruction and multi-alias regex matching across all 12 official Indian
-              SHC fields (pH, EC, OC, N, P, K, S, Zn, Fe, Cu, Mn, B).
+              table-row reconstruction across all 12 official Indian SHC parameters (pH, EC, OC, N,
+              P, K, S, Zn, Fe, Cu, Mn, B).
             </p>
           </div>
 
@@ -68,45 +68,43 @@ export function MethodologyModal({ open, onClose }: MethodologyModalProps) {
               2. SHC <span className="font-mono">kg/ha</span> Calibration
             </h3>
             <p className="mt-1 text-[#52605B]">
-              Indian Soil Health Cards report N, P, K in{" "}
+              Indian Soil Health Cards measure N, P, K in{" "}
               <span className="font-mono text-[#16211D]">kg/ha</span> (e.g., N Low &lt; 280, Medium
-              280–560, High &gt; 560), whereas standard crop datasets use normalized nutrient index
-              scales. Before running ML inference,{" "}
-              <span className="font-mono text-[#16211D]">unitCalibrator.ts</span> maps ICAR
-              Low/Medium/High boundaries piecewise into the model&apos;s feature space.
+              280–560, High &gt; 560). Before scoring,{" "}
+              <span className="font-mono text-[#16211D]">unitCalibrator.ts</span> maps official
+              ICAR Low/Medium/High fertility bands smoothly into the model&apos;s feature space.
             </p>
           </div>
 
           <div>
             <h3 className="font-semibold text-[#24543B]">
-              3. Two-Layer Prediction Engine
+              3. Hybrid ML &amp; ICAR Agronomy Engine (38 Crops)
             </h3>
             <ul className="mt-1 list-disc space-y-1 pl-4 text-[#52605B]">
               <li>
-                <strong>Layer 1 (On-Device ML — 22 Crops):</strong> Python-trained{" "}
+                <strong>On-Device ML Model:</strong> An offline-trained{" "}
                 <span className="font-mono text-[#16211D]">RandomForestClassifier</span> exported to
-                ONNX (<span className="font-mono text-[#16211D]">onnxruntime-web</span>) scores 22
-                benchmark crops from calibrated N, P, K, pH + district seasonal temperature,
-                humidity, and rainfall.
+                ONNX (<span className="font-mono text-[#16211D]">onnxruntime-web</span>) evaluates
+                calibrated N, P, K, pH alongside regional seasonal temperature, humidity, and
+                rainfall directly in your browser.
               </li>
               <li>
-                <strong>ICAR Crop Tolerance Profiles (+16 Major Indian Staples):</strong> Wheat,
-                Mustard, Soyabean, Groundnut, Bajra, Jowar, Ragi, Sugarcane, Potato, Onion, Tomato,
-                Barley, Sesame, Sunflower, Peas, and Turmeric are scored cleanly from published ICAR
-                soil (`kg/ha`, pH) &amp; climate bounds—bringing total coverage to{" "}
-                <strong>38 Indian crops</strong> without synthetic ML training rows.
+                <strong>ICAR Agronomic Tolerance Layer:</strong> Combines ML probabilities with
+                ICAR soil and climate tolerance envelopes across{" "}
+                <strong>38 Indian crops</strong> (cereals, pulses, oilseeds, millets, vegetables,
+                cash crops, and orchards).
               </li>
               <li>
-                <strong>Layer 2 (Agronomic Rules):</strong> Applies transparent multipliers &amp;
-                cautions for sowing season (Kharif/Rabi/Zaid), irrigation demand, regional zone fit,
-                salinity/Sulphur checks, previous-crop rotation, and Soil Health Card test staleness.
+                <strong>Context &amp; Rotation Rules:</strong> Adjusts suitability for sowing season
+                (Kharif/Rabi/Zaid/Perennial), irrigation availability, regional zone fit,
+                salinity/Sulphur balance, previous-crop rotation, and Soil Health Card test timing.
               </li>
             </ul>
           </div>
 
           {meta && (
             <div className="rounded-xl border border-[#E2DFD7] bg-[#F7F5F0] p-3.5">
-              <div className="font-semibold text-[#16211D]">Model Artifact Metrics (Live)</div>
+              <div className="font-semibold text-[#16211D]">Model Artifact Metrics</div>
               <div className="mt-2 grid grid-cols-2 gap-2 font-mono text-[11px]">
                 <div>
                   <span className="text-[#52605B]">5-Fold CV Acc:</span>{" "}
@@ -126,8 +124,7 @@ export function MethodologyModal({ open, onClose }: MethodologyModalProps) {
                 </div>
               </div>
               <div className="mt-2 text-[11px] text-[#52605B]">
-                Dataset: {meta.datasetSource} ({meta.datasetRows.toLocaleString()} rows,{" "}
-                {meta.cropCount} crops).
+                Coverage: 38 Indian crops • Client-side ONNX Runtime WebAssembly inference.
               </div>
             </div>
           )}

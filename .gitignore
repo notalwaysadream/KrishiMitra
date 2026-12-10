@@ -1,0 +1,24 @@
+# Dependencies & build output
+node_modules/
+dist/
+tsconfig.tsbuildinfo
+
+# Generated runtime worker/wasm copies (rebuilt by npm run dev / build)
+public/ort/
+public/pdf/
+
+# Python ML environment, raw downloaded data, and cache
+ml/.venv/
+ml/data/
+ml/__pycache__/
+*.pyc
+
+# Local planning & local-only test upload files
+PLAN.md
+sample_data/
+
+# OS, logs, and environment files
+.DS_Store
+*.log
+.env
+.env.*

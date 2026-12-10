@@ -1,0 +1,115 @@
+{
+  "modelName": "RandomForestClassifier (KrishiMitra Crop Suitability v1)",
+  "trainedAt": "2026-12-10T14:14:41.969212+00:00",
+  "datasetSource": "Gladiator07/Harvestify Crop_recommendation.csv (22 crops)",
+  "datasetRows": 2200,
+  "cropCount": 22,
+  "classes": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "featureOrder": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "unitMode": "index",
+  "shcCalibrationAnchors": {
+    "N": {
+      "shcLowMax": 280.0,
+      "shcMedMax": 560.0,
+      "shcCap": 840.0,
+      "modelMin": 12.0,
+      "modelLowMax": 45.0,
+      "modelMedMax": 95.0,
+      "modelMax": 135.0
+    },
+    "P": {
+      "shcLowMax": 10.0,
+      "shcMedMax": 25.0,
+      "shcCap": 60.0,
+      "modelMin": 12.0,
+      "modelLowMax": 35.0,
+      "modelMedMax": 62.0,
+      "modelMax": 95.0
+    },
+    "K": {
+      "shcLowMax": 120.0,
+      "shcMedMax": 280.0,
+      "shcCap": 600.0,
+      "modelMin": 12.0,
+      "modelLowMax": 25.0,
+      "modelMedMax": 52.0,
+      "modelMax": 88.0
+    }
+  },
+  "featureRanges": {
+    "N": {
+      "min": 0.0,
+      "max": 140.0,
+      "mean": 50.55
+    },
+    "P": {
+      "min": 5.0,
+      "max": 145.0,
+      "mean": 53.36
+    },
+    "K": {
+      "min": 5.0,
+      "max": 205.0,
+      "mean": 48.15
+    },
+    "temperature": {
+      "min": 8.83,
+      "max": 43.68,
+      "mean": 25.62
+    },
+    "humidity": {
+      "min": 14.26,
+      "max": 99.98,
+      "mean": 71.48
+    },
+    "ph": {
+      "min": 3.5,
+      "max": 9.94,
+      "mean": 6.47
+    },
+    "rainfall": {
+      "min": 20.21,
+      "max": 298.56,
+      "mean": 103.46
+    }
+  },
+  "metrics": {
+    "cvAccuracy": 0.9955,
+    "cvTop3Accuracy": 1.0,
+    "holdoutAccuracy": 0.9955,
+    "holdoutMacroF1": 0.9955,
+    "holdoutTop3Accuracy": 1.0
+  },
+  "onnxSizeKb": 1505.4
+}

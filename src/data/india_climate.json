@@ -1,0 +1,524 @@
+{
+  "Andaman and Nicobar Islands": {
+    "zone": "coastal_tropical",
+    "districts": ["Nicobar", "North and Middle Andaman", "South Andaman (Port Blair)", "State Average"],
+    "climate": {
+      "kharif": { "temperature": 27.5, "humidity": 87, "rainfall": 265 },
+      "rabi": { "temperature": 26.5, "humidity": 79, "rainfall": 110 },
+      "zaid": { "temperature": 28.5, "humidity": 80, "rainfall": 120 },
+      "perennial": { "temperature": 27.5, "humidity": 82, "rainfall": 195 }
+    }
+  },
+  "Andhra Pradesh": {
+    "zone": "coastal_tropical",
+    "districts": [
+      "Anantapur", "Chittoor", "East Godavari", "Eluru", "Guntur", "Kadapa (YSR)",
+      "Kakinada", "Krishna", "Kurnool", "Nandyal", "Nellore (SPSR)", "NTR (Vijayawada)",
+      "Prakasam", "Srikakulam", "Tirupati", "Visakhapatnam", "Vizianagaram", "West Godavari",
+      "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 29.5, "humidity": 76, "rainfall": 165 },
+      "rabi": { "temperature": 25.0, "humidity": 68, "rainfall": 65 },
+      "zaid": { "temperature": 33.5, "humidity": 58, "rainfall": 35 },
+      "perennial": { "temperature": 28.5, "humidity": 72, "rainfall": 135 }
+    }
+  },
+  "Arunachal Pradesh": {
+    "zone": "himalayan",
+    "districts": [
+      "Changlang", "East Kameng", "East Siang", "Itanagar (Papum Pare)", "Lohit",
+      "Lower Subansiri", "Tawang", "Tirap", "Upper Siang", "West Kameng", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 23.0, "humidity": 85, "rainfall": 265 },
+      "rabi": { "temperature": 15.5, "humidity": 76, "rainfall": 60 },
+      "zaid": { "temperature": 21.0, "humidity": 78, "rainfall": 140 },
+      "perennial": { "temperature": 19.5, "humidity": 81, "rainfall": 210 }
+    }
+  },
+  "Assam": {
+    "zone": "eastern_delta",
+    "districts": [
+      "Barpeta", "Bongaigaon", "Cachar", "Darrang", "Dhubri", "Dibrugarh", "Goalpara",
+      "Golaghat", "Jorhat", "Kamrup", "Kamrup Metropolitan (Guwahati)", "Karbi Anglong",
+      "Lakhimpur", "Nagaon", "Nalbari", "Sivasagar", "Sonitpur", "Tinsukia", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 28.0, "humidity": 85, "rainfall": 255 },
+      "rabi": { "temperature": 19.5, "humidity": 75, "rainfall": 45 },
+      "zaid": { "temperature": 26.0, "humidity": 79, "rainfall": 150 },
+      "perennial": { "temperature": 24.5, "humidity": 81, "rainfall": 205 }
+    }
+  },
+  "Bihar": {
+    "zone": "indo_gangetic",
+    "districts": [
+      "Araria", "Aurangabad", "Begusarai", "Bhagalpur", "Bhojpur", "Darbhanga",
+      "East Champaran", "Gaya", "Gopalganj", "Katihar", "Madhubani", "Munger",
+      "Muzaffarpur", "Nalanda", "Nawada", "Patna", "Purnia", "Rohtas", "Saharsa",
+      "Samastipur", "Saran", "Sitamarhi", "Siwan", "Vaishali", "West Champaran", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 30.0, "humidity": 81, "rainfall": 210 },
+      "rabi": { "temperature": 19.0, "humidity": 65, "rainfall": 30 },
+      "zaid": { "temperature": 32.5, "humidity": 52, "rainfall": 42 },
+      "perennial": { "temperature": 26.5, "humidity": 70, "rainfall": 130 }
+    }
+  },
+  "Chandigarh": {
+    "zone": "indo_gangetic",
+    "districts": ["Chandigarh", "State Average"],
+    "climate": {
+      "kharif": { "temperature": 29.5, "humidity": 74, "rainfall": 165 },
+      "rabi": { "temperature": 16.0, "humidity": 62, "rainfall": 36 },
+      "zaid": { "temperature": 32.0, "humidity": 42, "rainfall": 28 },
+      "perennial": { "temperature": 24.0, "humidity": 61, "rainfall": 90 }
+    }
+  },
+  "Chhattisgarh": {
+    "zone": "central_plateau",
+    "districts": [
+      "Balod", "Baloda Bazar", "Bastar", "Bemetara", "Bilaspur", "Dantewada", "Dhamtari",
+      "Durg", "Janjgir-Champa", "Jashpur", "Kanker", "Korba", "Mahasamund", "Raigarh",
+      "Raipur", "Rajnandgaon", "Surguja", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 28.0, "humidity": 80, "rainfall": 225 },
+      "rabi": { "temperature": 21.5, "humidity": 56, "rainfall": 28 },
+      "zaid": { "temperature": 33.0, "humidity": 42, "rainfall": 25 },
+      "perennial": { "temperature": 27.0, "humidity": 64, "rainfall": 140 }
+    }
+  },
+  "Dadra and Nagar Haveli and Daman and Diu": {
+    "zone": "coastal_tropical",
+    "districts": ["Dadra and Nagar Haveli (Silvassa)", "Daman", "Diu", "State Average"],
+    "climate": {
+      "kharif": { "temperature": 28.0, "humidity": 85, "rainfall": 245 },
+      "rabi": { "temperature": 24.5, "humidity": 62, "rainfall": 20 },
+      "zaid": { "temperature": 30.5, "humidity": 68, "rainfall": 20 },
+      "perennial": { "temperature": 27.5, "humidity": 73, "rainfall": 150 }
+    }
+  },
+  "Delhi": {
+    "zone": "indo_gangetic",
+    "districts": [
+      "Central Delhi", "East Delhi", "New Delhi", "North Delhi", "North West Delhi",
+      "South Delhi", "South West Delhi", "West Delhi", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 31.0, "humidity": 71, "rainfall": 135 },
+      "rabi": { "temperature": 17.5, "humidity": 58, "rainfall": 25 },
+      "zaid": { "temperature": 34.0, "humidity": 38, "rainfall": 22 },
+      "perennial": { "temperature": 25.5, "humidity": 57, "rainfall": 80 }
+    }
+  },
+  "Goa": {
+    "zone": "coastal_tropical",
+    "districts": ["North Goa (Panaji)", "South Goa (Margao)", "State Average"],
+    "climate": {
+      "kharif": { "temperature": 27.5, "humidity": 87, "rainfall": 275 },
+      "rabi": { "temperature": 26.5, "humidity": 71, "rainfall": 35 },
+      "zaid": { "temperature": 29.5, "humidity": 74, "rainfall": 45 },
+      "perennial": { "temperature": 27.8, "humidity": 79, "rainfall": 215 }
+    }
+  },
+  "Gujarat": {
+    "zone": "semi_arid_peninsular",
+    "districts": [
+      "Ahmedabad", "Amreli", "Anand", "Banaskantha", "Bharuch", "Bhavnagar", "Gandhinagar",
+      "Jamnagar", "Junagadh", "Kheda", "Kutch (Bhuj)", "Mehsana", "Navsari", "Patan",
+      "Porbandar", "Rajkot", "Sabarkantha", "Surat", "Surendranagar", "Vadodara", "Valsad",
+      "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 29.5, "humidity": 74, "rainfall": 135 },
+      "rabi": { "temperature": 22.0, "humidity": 48, "rainfall": 22 },
+      "zaid": { "temperature": 33.5, "humidity": 44, "rainfall": 20 },
+      "perennial": { "temperature": 27.5, "humidity": 58, "rainfall": 85 }
+    }
+  },
+  "Haryana": {
+    "zone": "indo_gangetic",
+    "districts": [
+      "Ambala", "Bhiwani", "Faridabad", "Fatehabad", "Gurugram", "Hisar", "Jhajjar",
+      "Jind", "Kaithal", "Karnal", "Kurukshetra", "Mahendragarh", "Palwal", "Panchkula",
+      "Panipat", "Rewari", "Rohtak", "Sirsa", "Sonipat", "Yamunanagar", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 31.0, "humidity": 70, "rainfall": 125 },
+      "rabi": { "temperature": 17.5, "humidity": 58, "rainfall": 28 },
+      "zaid": { "temperature": 33.5, "humidity": 40, "rainfall": 24 },
+      "perennial": { "temperature": 25.5, "humidity": 58, "rainfall": 75 }
+    }
+  },
+  "Himachal Pradesh": {
+    "zone": "himalayan",
+    "districts": [
+      "Bilaspur", "Chamba", "Hamirpur", "Kangra", "Kinnaur", "Kullu", "Lahaul and Spiti",
+      "Mandi", "Shimla", "Sirmaur", "Solan", "Una", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 21.5, "humidity": 76, "rainfall": 175 },
+      "rabi": { "temperature": 11.0, "humidity": 62, "rainfall": 65 },
+      "zaid": { "temperature": 20.5, "humidity": 56, "rainfall": 55 },
+      "perennial": { "temperature": 16.5, "humidity": 66, "rainfall": 115 }
+    }
+  },
+  "Jammu and Kashmir": {
+    "zone": "himalayan",
+    "districts": [
+      "Anantnag", "Bandipora", "Baramulla", "Budgam", "Doda", "Ganderbal", "Jammu",
+      "Kathua", "Kishtwar", "Kulgam", "Kupwara", "Poonch", "Pulwama", "Rajouri",
+      "Samba", "Shopian", "Srinagar", "Udhampur", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 22.0, "humidity": 69, "rainfall": 115 },
+      "rabi": { "temperature": 9.8, "humidity": 68, "rainfall": 78 },
+      "zaid": { "temperature": 21.0, "humidity": 54, "rainfall": 60 },
+      "perennial": { "temperature": 15.5, "humidity": 65, "rainfall": 95 }
+    }
+  },
+  "Jharkhand": {
+    "zone": "central_plateau",
+    "districts": [
+      "Bokaro", "Chatra", "Deoghar", "Dhanbad", "Dumka", "East Singhbhum (Jamshedpur)",
+      "Garhwa", "Giridih", "Godda", "Gumla", "Hazaribagh", "Koderma", "Lohardaga",
+      "Palamu", "Ramgarh", "Ranchi", "Sahibganj", "West Singhbhum", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 27.5, "humidity": 81, "rainfall": 220 },
+      "rabi": { "temperature": 19.5, "humidity": 58, "rainfall": 32 },
+      "zaid": { "temperature": 31.5, "humidity": 45, "rainfall": 35 },
+      "perennial": { "temperature": 25.5, "humidity": 64, "rainfall": 135 }
+    }
+  },
+  "Karnataka": {
+    "zone": "western_ghats_hills",
+    "districts": [
+      "Bagalkote", "Ballari", "Belagavi", "Bengaluru Rural", "Bengaluru Urban", "Bidar",
+      "Chamarajanagara", "Chikkaballapura", "Chikkamagaluru", "Chitradurga",
+      "Dakshina Kannada (Mangaluru)", "Davanagere", "Dharwad (Hubballi)", "Gadag",
+      "Hassan", "Haveri", "Kalaburagi", "Kodagu", "Kolar", "Koppal", "Mandya", "Mysuru",
+      "Raichur", "Ramanagara", "Shivamogga", "Tumakuru", "Udupi", "Uttara Kannada",
+      "Vijayapura", "Yadgir", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 25.5, "humidity": 78, "rainfall": 165 },
+      "rabi": { "temperature": 22.5, "humidity": 60, "rainfall": 45 },
+      "zaid": { "temperature": 29.0, "humidity": 54, "rainfall": 45 },
+      "perennial": { "temperature": 24.8, "humidity": 68, "rainfall": 120 }
+    },
+    "districtOverrides": {
+      "Bengaluru Urban": {
+        "kharif": { "temperature": 24.0, "humidity": 76, "rainfall": 145 },
+        "rabi": { "temperature": 21.5, "humidity": 61, "rainfall": 40 },
+        "zaid": { "temperature": 27.5, "humidity": 53, "rainfall": 55 },
+        "perennial": { "temperature": 23.8, "humidity": 66, "rainfall": 105 }
+      },
+      "Bengaluru Rural": {
+        "kharif": { "temperature": 24.2, "humidity": 75, "rainfall": 140 },
+        "rabi": { "temperature": 21.5, "humidity": 60, "rainfall": 38 },
+        "zaid": { "temperature": 27.8, "humidity": 52, "rainfall": 52 },
+        "perennial": { "temperature": 24.0, "humidity": 65, "rainfall": 100 }
+      }
+    }
+  },
+  "Kerala": {
+    "zone": "coastal_tropical",
+    "districts": [
+      "Alappuzha", "Ernakulam (Kochi)", "Idukki", "Kannur", "Kasaragod", "Kollam",
+      "Kottayam", "Kozhikode", "Malappuram", "Palakkad", "Pathanamthitta",
+      "Thiruvananthapuram", "Thrissur", "Wayanad", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 26.5, "humidity": 88, "rainfall": 275 },
+      "rabi": { "temperature": 27.0, "humidity": 77, "rainfall": 110 },
+      "zaid": { "temperature": 29.0, "humidity": 78, "rainfall": 95 },
+      "perennial": { "temperature": 27.2, "humidity": 82, "rainfall": 215 }
+    }
+  },
+  "Ladakh": {
+    "zone": "himalayan",
+    "districts": ["Kargil", "Leh", "State Average"],
+    "climate": {
+      "kharif": { "temperature": 16.5, "humidity": 42, "rainfall": 35 },
+      "rabi": { "temperature": 5.0, "humidity": 45, "rainfall": 25 },
+      "zaid": { "temperature": 14.0, "humidity": 38, "rainfall": 25 },
+      "perennial": { "temperature": 10.5, "humidity": 42, "rainfall": 28 }
+    }
+  },
+  "Lakshadweep": {
+    "zone": "coastal_tropical",
+    "districts": ["Kavaratti (Lakshadweep)", "State Average"],
+    "climate": {
+      "kharif": { "temperature": 28.0, "humidity": 85, "rainfall": 245 },
+      "rabi": { "temperature": 27.5, "humidity": 77, "rainfall": 95 },
+      "zaid": { "temperature": 29.5, "humidity": 78, "rainfall": 85 },
+      "perennial": { "temperature": 28.2, "humidity": 80, "rainfall": 175 }
+    }
+  },
+  "Madhya Pradesh": {
+    "zone": "central_plateau",
+    "districts": [
+      "Balaghat", "Betul", "Bhopal", "Chhindwara", "Damoh", "Dewas", "Dhar", "Guna",
+      "Gwalior", "Hoshangabad (Narmadapuram)", "Indore", "Jabalpur", "Katni", "Khandwa",
+      "Khargone", "Mandsaur", "Morena", "Narsinghpur", "Neemuch", "Ratlam", "Rewa",
+      "Sagar", "Satna", "Sehore", "Seoni", "Shahdol", "Shivpuri", "Ujjain", "Vidisha",
+      "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 28.5, "humidity": 77, "rainfall": 195 },
+      "rabi": { "temperature": 19.5, "humidity": 52, "rainfall": 24 },
+      "zaid": { "temperature": 33.5, "humidity": 34, "rainfall": 20 },
+      "perennial": { "temperature": 26.0, "humidity": 56, "rainfall": 110 }
+    }
+  },
+  "Maharashtra": {
+    "zone": "semi_arid_peninsular",
+    "districts": [
+      "Ahmednagar", "Akola", "Amravati", "Aurangabad (Chhatrapati Sambhajinagar)",
+      "Beed", "Bhandara", "Buldhana", "Chandrapur", "Dhule", "Gadchiroli", "Gondia",
+      "Hingoli", "Jalgaon", "Jalna", "Kolhapur", "Latur", "Mumbai", "Mumbai Suburban",
+      "Nagpur", "Nanded", "Nandurbar", "Nashik", "Osmanabad (Dharashiv)", "Palghar",
+      "Parbhani", "Pune", "Raigad", "Ratnagiri", "Sangli", "Satara", "Sindhudurg",
+      "Solapur", "Thane", "Wardha", "Washim", "Yavatmal", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 27.5, "humidity": 77, "rainfall": 155 },
+      "rabi": { "temperature": 22.5, "humidity": 52, "rainfall": 28 },
+      "zaid": { "temperature": 32.0, "humidity": 42, "rainfall": 22 },
+      "perennial": { "temperature": 26.5, "humidity": 60, "rainfall": 100 }
+    },
+    "districtOverrides": {
+      "Mumbai": {
+        "kharif": { "temperature": 28.0, "humidity": 86, "rainfall": 270 },
+        "rabi": { "temperature": 25.5, "humidity": 68, "rainfall": 22 },
+        "zaid": { "temperature": 30.0, "humidity": 72, "rainfall": 25 },
+        "perennial": { "temperature": 27.5, "humidity": 76, "rainfall": 185 }
+      },
+      "Mumbai Suburban": {
+        "kharif": { "temperature": 28.0, "humidity": 86, "rainfall": 270 },
+        "rabi": { "temperature": 25.5, "humidity": 68, "rainfall": 22 },
+        "zaid": { "temperature": 30.0, "humidity": 72, "rainfall": 25 },
+        "perennial": { "temperature": 27.5, "humidity": 76, "rainfall": 185 }
+      }
+    }
+  },
+  "Manipur": {
+    "zone": "himalayan",
+    "districts": [
+      "Bishnupur", "Chandel", "Churachandpur", "Imphal East", "Imphal West", "Senapati",
+      "Tamenglong", "Thoubal", "Ukhrul", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 24.5, "humidity": 82, "rainfall": 215 },
+      "rabi": { "temperature": 16.0, "humidity": 70, "rainfall": 42 },
+      "zaid": { "temperature": 23.5, "humidity": 72, "rainfall": 105 },
+      "perennial": { "temperature": 21.0, "humidity": 76, "rainfall": 155 }
+    }
+  },
+  "Meghalaya": {
+    "zone": "himalayan",
+    "districts": [
+      "East Garo Hills", "East Jaintia Hills", "East Khasi Hills (Shillong)",
+      "Ri Bhoi", "West Garo Hills", "West Jaintia Hills", "West Khasi Hills", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 22.0, "humidity": 87, "rainfall": 280 },
+      "rabi": { "temperature": 14.5, "humidity": 74, "rainfall": 45 },
+      "zaid": { "temperature": 21.0, "humidity": 78, "rainfall": 145 },
+      "perennial": { "temperature": 19.0, "humidity": 81, "rainfall": 220 }
+    }
+  },
+  "Mizoram": {
+    "zone": "himalayan",
+    "districts": ["Aizawl", "Champhai", "Kolasib", "Lawngtlai", "Lunglei", "Mamit", "Serchhip", "State Average"],
+    "climate": {
+      "kharif": { "temperature": 24.0, "humidity": 85, "rainfall": 255 },
+      "rabi": { "temperature": 17.0, "humidity": 72, "rainfall": 45 },
+      "zaid": { "temperature": 23.0, "humidity": 74, "rainfall": 120 },
+      "perennial": { "temperature": 21.0, "humidity": 78, "rainfall": 185 }
+    }
+  },
+  "Nagaland": {
+    "zone": "himalayan",
+    "districts": ["Dimapur", "Kiphire", "Kohima", "Mokokchung", "Mon", "Phek", "Tuensang", "Wokha", "Zunheboto", "State Average"],
+    "climate": {
+      "kharif": { "temperature": 23.5, "humidity": 84, "rainfall": 235 },
+      "rabi": { "temperature": 15.5, "humidity": 71, "rainfall": 40 },
+      "zaid": { "temperature": 22.5, "humidity": 73, "rainfall": 110 },
+      "perennial": { "temperature": 20.5, "humidity": 77, "rainfall": 170 }
+    }
+  },
+  "Odisha": {
+    "zone": "eastern_delta",
+    "districts": [
+      "Angul", "Balangir", "Baleshwar", "Bargarh", "Bhadrak", "Cuttack", "Dhenkanal",
+      "Ganjam", "Jagatsinghpur", "Jajpur", "Kalahandi", "Kendrapara", "Keonjhar",
+      "Khordha (Bhubaneswar)", "Koraput", "Mayurbhanj", "Nayagarh", "Puri", "Rayagada",
+      "Sambalpur", "Sundargarh", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 28.5, "humidity": 83, "rainfall": 235 },
+      "rabi": { "temperature": 22.5, "humidity": 65, "rainfall": 40 },
+      "zaid": { "temperature": 31.5, "humidity": 62, "rainfall": 55 },
+      "perennial": { "temperature": 27.0, "humidity": 73, "rainfall": 160 }
+    }
+  },
+  "Puducherry": {
+    "zone": "coastal_tropical",
+    "districts": ["Karaikal", "Mahe", "Puducherry", "Yanam", "State Average"],
+    "climate": {
+      "kharif": { "temperature": 29.5, "humidity": 75, "rainfall": 125 },
+      "rabi": { "temperature": 25.5, "humidity": 81, "rainfall": 175 },
+      "zaid": { "temperature": 31.0, "humidity": 70, "rainfall": 45 },
+      "perennial": { "temperature": 28.5, "humidity": 76, "rainfall": 145 }
+    }
+  },
+  "Punjab": {
+    "zone": "indo_gangetic",
+    "districts": [
+      "Amritsar", "Barnala", "Bathinda", "Faridkot", "Fatehgarh Sahib", "Fazilka",
+      "Ferozepur", "Gurdaspur", "Hoshiarpur", "Jalandhar", "Kapurthala", "Ludhiana",
+      "Mansa", "Moga", "Mohali (SAS Nagar)", "Muktsar", "Pathankot", "Patiala",
+      "Rupnagar", "Sangrur", "Tarn Taran", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 30.5, "humidity": 73, "rainfall": 150 },
+      "rabi": { "temperature": 16.5, "humidity": 63, "rainfall": 34 },
+      "zaid": { "temperature": 33.0, "humidity": 42, "rainfall": 26 },
+      "perennial": { "temperature": 24.5, "humidity": 61, "rainfall": 85 }
+    }
+  },
+  "Rajasthan": {
+    "zone": "arid",
+    "districts": [
+      "Ajmer", "Alwar", "Banswara", "Baran", "Barmer", "Bharatpur", "Bhilwara",
+      "Bikaner", "Bundi", "Chittorgarh", "Churu", "Dausa", "Hanumangarh", "Jaipur",
+      "Jaisalmer", "Jalore", "Jhalawar", "Jhunjhunu", "Jodhpur", "Kota", "Nagaur",
+      "Pali", "Sikar", "Sri Ganganagar", "Tonk", "Udaipur", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 31.5, "humidity": 62, "rainfall": 95 },
+      "rabi": { "temperature": 18.5, "humidity": 44, "rainfall": 20 },
+      "zaid": { "temperature": 35.5, "humidity": 30, "rainfall": 20 },
+      "perennial": { "temperature": 27.0, "humidity": 46, "rainfall": 55 }
+    }
+  },
+  "Sikkim": {
+    "zone": "himalayan",
+    "districts": ["East Sikkim (Gangtok)", "North Sikkim", "South Sikkim", "West Sikkim", "State Average"],
+    "climate": {
+      "kharif": { "temperature": 19.5, "humidity": 85, "rainfall": 245 },
+      "rabi": { "temperature": 10.5, "humidity": 73, "rainfall": 50 },
+      "zaid": { "temperature": 17.5, "humidity": 77, "rainfall": 130 },
+      "perennial": { "temperature": 15.8, "humidity": 79, "rainfall": 175 }
+    }
+  },
+  "Tamil Nadu": {
+    "zone": "coastal_tropical",
+    "districts": [
+      "Chengalpattu", "Chennai", "Coimbatore", "Cuddalore", "Dharmapuri", "Dindigul",
+      "Erode", "Kallakurichi", "Kanchipuram", "Kanyakumari", "Karur", "Krishnagiri",
+      "Madurai", "Nagapattinam", "Namakkal", "Nilgiris (Ooty)", "Pudukkottai",
+      "Ramanathapuram", "Salem", "Sivaganga", "Thanjavur", "Theni", "Thoothukudi",
+      "Tiruchirappalli", "Tirunelveli", "Tiruppur", "Tiruvallur", "Tiruvannamalai",
+      "Vellore", "Viluppuram", "Virudhunagar", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 29.0, "humidity": 72, "rainfall": 115 },
+      "rabi": { "temperature": 25.5, "humidity": 77, "rainfall": 145 },
+      "zaid": { "temperature": 31.5, "humidity": 64, "rainfall": 45 },
+      "perennial": { "temperature": 28.2, "humidity": 72, "rainfall": 120 }
+    },
+    "districtOverrides": {
+      "Nilgiris (Ooty)": {
+        "kharif": { "temperature": 17.5, "humidity": 84, "rainfall": 195 },
+        "rabi": { "temperature": 15.0, "humidity": 76, "rainfall": 115 },
+        "zaid": { "temperature": 18.5, "humidity": 72, "rainfall": 90 },
+        "perennial": { "temperature": 16.8, "humidity": 78, "rainfall": 145 }
+      }
+    }
+  },
+  "Telangana": {
+    "zone": "semi_arid_peninsular",
+    "districts": [
+      "Adilabad", "Bhadradri Kothagudem", "Hyderabad", "Jagtial", "Kamareddy",
+      "Karimnagar", "Khammam", "Mahabubnagar", "Mancherial", "Medak", "Medchal-Malkajgiri",
+      "Nalgonda", "Nizamabad", "Peddapalli", "Rangareddy", "Sangareddy", "Siddipet",
+      "Suryapet", "Vikarabad", "Warangal", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 28.5, "humidity": 76, "rainfall": 165 },
+      "rabi": { "temperature": 23.0, "humidity": 58, "rainfall": 30 },
+      "zaid": { "temperature": 33.5, "humidity": 44, "rainfall": 25 },
+      "perennial": { "temperature": 27.5, "humidity": 61, "rainfall": 105 }
+    }
+  },
+  "Tripura": {
+    "zone": "eastern_delta",
+    "districts": ["Dhalai", "Gomati", "Khowai", "North Tripura", "Sepahijala", "South Tripura", "Unakoti", "West Tripura (Agartala)", "State Average"],
+    "climate": {
+      "kharif": { "temperature": 28.0, "humidity": 84, "rainfall": 245 },
+      "rabi": { "temperature": 20.0, "humidity": 72, "rainfall": 38 },
+      "zaid": { "temperature": 27.5, "humidity": 76, "rainfall": 135 },
+      "perennial": { "temperature": 25.0, "humidity": 78, "rainfall": 180 }
+    }
+  },
+  "Uttar Pradesh": {
+    "zone": "indo_gangetic",
+    "districts": [
+      "Agra", "Aligarh", "Amethi", "Ayodhya", "Azamgarh", "Bareilly", "Basti",
+      "Bijnor", "Bulandshahr", "Deoria", "Etawah", "Gautam Buddha Nagar (Noida)",
+      "Ghaziabad", "Ghazipur", "Gonda", "Gorakhpur", "Hardoi", "Jhansi", "Kanpur Nagar",
+      "Kushinagar", "Lakhimpur Kheri", "Lucknow", "Mathura", "Meerut", "Mirzapur",
+      "Moradabad", "Muzaffarnagar", "Prayagraj", "Rae Bareli", "Saharanpur",
+      "Shahjahanpur", "Sitapur", "Sultanpur", "Unnao", "Varanasi", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 30.0, "humidity": 78, "rainfall": 175 },
+      "rabi": { "temperature": 18.0, "humidity": 62, "rainfall": 28 },
+      "zaid": { "temperature": 33.5, "humidity": 41, "rainfall": 24 },
+      "perennial": { "temperature": 25.8, "humidity": 62, "rainfall": 105 }
+    }
+  },
+  "Uttarakhand": {
+    "zone": "himalayan",
+    "districts": [
+      "Almora", "Bageshwar", "Chamoli", "Champawat", "Dehradun", "Haridwar",
+      "Nainital", "Pauri Garhwal", "Pithoragarh", "Rudraprayag", "Tehri Garhwal",
+      "Udham Singh Nagar", "Uttarkashi", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 24.0, "humidity": 80, "rainfall": 225 },
+      "rabi": { "temperature": 13.0, "humidity": 64, "rainfall": 52 },
+      "zaid": { "temperature": 23.5, "humidity": 52, "rainfall": 50 },
+      "perennial": { "temperature": 19.0, "humidity": 66, "rainfall": 135 }
+    }
+  },
+  "West Bengal": {
+    "zone": "eastern_delta",
+    "districts": [
+      "Alipurduar", "Bankura", "Birbhum", "Cooch Behar", "Dakshin Dinajpur",
+      "Darjeeling", "Hooghly", "Howrah", "Jalpaiguri", "Jhargram", "Kalimpong",
+      "Kolkata", "Malda", "Murshidabad", "Nadia", "North 24 Parganas",
+      "Paschim Bardhaman", "Paschim Medinipur", "Purba Bardhaman", "Purba Medinipur",
+      "Purulia", "South 24 Parganas", "Uttar Dinajpur", "State Average"
+    ],
+    "climate": {
+      "kharif": { "temperature": 28.5, "humidity": 85, "rainfall": 245 },
+      "rabi": { "temperature": 20.5, "humidity": 69, "rainfall": 35 },
+      "zaid": { "temperature": 30.5, "humidity": 71, "rainfall": 90 },
+      "perennial": { "temperature": 26.5, "humidity": 76, "rainfall": 175 }
+    },
+    "districtOverrides": {
+      "Darjeeling": {
+        "kharif": { "temperature": 20.0, "humidity": 88, "rainfall": 280 },
+        "rabi": { "temperature": 11.5, "humidity": 74, "rainfall": 45 },
+        "zaid": { "temperature": 18.0, "humidity": 79, "rainfall": 135 },
+        "perennial": { "temperature": 16.5, "humidity": 81, "rainfall": 205 }
+      }
+    }
+  }
+}

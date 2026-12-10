@@ -1,0 +1,121 @@
+{
+  "ph": {
+    "label": "Soil pH (Reaction)",
+    "shortLabel": "pH",
+    "unit": "pH",
+    "group": "chemical",
+    "idealRange": "6.5 – 7.5",
+    "acidicMax": 6.5,
+    "alkalineMin": 7.5,
+    "highAlkalineMin": 8.5,
+    "remedyLow": "Soil is acidic (< 6.5). Incorporate agricultural lime or dolomite based on lime requirement before sowing.",
+    "remedyHigh": "Soil is alkaline (> 8.0). Apply organic compost/FYM and gypsum if sodic; prefer salt-tolerant cultivars."
+  },
+  "ec": {
+    "label": "Electrical Conductivity (EC)",
+    "shortLabel": "EC",
+    "unit": "dS/m",
+    "group": "chemical",
+    "idealRange": "< 1.0 dS/m",
+    "normalMax": 1.0,
+    "marginalMax": 2.0,
+    "remedyHigh": "Elevated soluble salts (>= 1.0 dS/m). Improve drainage, leach salts with pre-sowing irrigation, and add organic manure."
+  },
+  "oc": {
+    "label": "Organic Carbon (OC)",
+    "shortLabel": "OC",
+    "unit": "%",
+    "group": "chemical",
+    "idealRange": "0.50 – 0.75 %",
+    "lowMax": 0.5,
+    "highMin": 0.75,
+    "remedyLow": "Low organic matter (< 0.50%). Incorporate 5–10 t/ha well-decomposed FYM, vermicompost, or green manure (sunhemp / sesbania)."
+  },
+  "n": {
+    "label": "Available Nitrogen (N)",
+    "shortLabel": "Nitrogen (N)",
+    "unit": "kg/ha",
+    "group": "macro",
+    "idealRange": "280 – 560 kg/ha",
+    "lowMax": 280,
+    "highMin": 560,
+    "remedyLow": "Low Nitrogen (< 280 kg/ha). Apply split nitrogen doses (basal + top-dressing), or rotate with pulses/biofertilizers (Rhizobium/Azotobacter).",
+    "remedyHigh": "High Nitrogen (> 560 kg/ha). Reduce basal urea by 20–25% to avoid excessive vegetative lodging and pest susceptibility."
+  },
+  "p": {
+    "label": "Available Phosphorus (P)",
+    "shortLabel": "Phosphorus (P)",
+    "unit": "kg/ha",
+    "group": "macro",
+    "idealRange": "10 – 25 kg/ha",
+    "lowMax": 10,
+    "highMin": 25,
+    "remedyLow": "Low Phosphorus (< 10 kg/ha). Apply basal DAP/SSP near root zone and consider PSB (Phosphate Solubilizing Bacteria).",
+    "remedyHigh": "High Phosphorus (> 25 kg/ha). Avoid over-applying DAP; excess P can block Zinc uptake."
+  },
+  "k": {
+    "label": "Available Potassium (K)",
+    "shortLabel": "Potassium (K)",
+    "unit": "kg/ha",
+    "group": "macro",
+    "idealRange": "120 – 280 kg/ha",
+    "lowMax": 120,
+    "highMin": 280,
+    "remedyLow": "Low Potassium (< 120 kg/ha). Supplement basal MOP (Muriate of Potash) or wood ash/potash-rich compost for drought & stem strength.",
+    "remedyHigh": "High Potassium (> 280 kg/ha). Potash reserves are ample; skip extra MOP unless growing heavy K-feeding crops like banana."
+  },
+  "s": {
+    "label": "Available Sulphur (S)",
+    "shortLabel": "Sulphur (S)",
+    "unit": "ppm",
+    "group": "micro",
+    "idealRange": ">= 10.0 ppm",
+    "sufficientMin": 10.0,
+    "remedyLow": "Sulphur deficient (< 10 ppm). Important for oilseeds & pulses—use SSP instead of DAP, or apply elemental sulphur/gypsum."
+  },
+  "zn": {
+    "label": "Available Zinc (Zn)",
+    "shortLabel": "Zinc (Zn)",
+    "unit": "ppm",
+    "group": "micro",
+    "idealRange": ">= 0.60 ppm",
+    "sufficientMin": 0.6,
+    "remedyLow": "Zinc deficient (< 0.6 ppm)—very common in Indian alluvial soils. Apply 20–25 kg/ha Zinc Sulphate heptahydrate as basal dose."
+  },
+  "fe": {
+    "label": "Available Iron (Fe)",
+    "shortLabel": "Iron (Fe)",
+    "unit": "ppm",
+    "group": "micro",
+    "idealRange": ">= 4.50 ppm",
+    "sufficientMin": 4.5,
+    "remedyLow": "Iron deficient (< 4.5 ppm). Foliar spray 0.5% Ferrous Sulphate or incorporate organic manure to improve Fe chelation."
+  },
+  "cu": {
+    "label": "Available Copper (Cu)",
+    "shortLabel": "Copper (Cu)",
+    "unit": "ppm",
+    "group": "micro",
+    "idealRange": ">= 0.20 ppm",
+    "sufficientMin": 0.2,
+    "remedyLow": "Copper deficient (< 0.2 ppm). Apply Copper Sulphate micro-dose in soil or balanced micronutrient mixture."
+  },
+  "mn": {
+    "label": "Available Manganese (Mn)",
+    "shortLabel": "Manganese (Mn)",
+    "unit": "ppm",
+    "group": "micro",
+    "idealRange": ">= 2.00 ppm",
+    "sufficientMin": 2.0,
+    "remedyLow": "Manganese deficient (< 2.0 ppm). Spray 0.5% Manganese Sulphate if yellowing appears between leaf veins."
+  },
+  "b": {
+    "label": "Available Boron (B)",
+    "shortLabel": "Boron (B)",
+    "unit": "ppm",
+    "group": "micro",
+    "idealRange": ">= 0.50 ppm",
+    "sufficientMin": 0.5,
+    "remedyLow": "Boron deficient (< 0.5 ppm). Apply 10 kg/ha Borax carefully (avoid over-application) to support flowering and pod set."
+  }
+}

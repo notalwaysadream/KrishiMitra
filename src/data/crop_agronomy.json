@@ -1,6 +1,7 @@
 {
   "rice": {
     "displayName": "Paddy / Rice",
+    "kannadaName": "ಭತ್ತ",
     "source": "ml",
     "seasons": ["kharif", "rabi"],
     "waterDemand": "high",
@@ -13,6 +14,7 @@
   },
   "maize": {
     "displayName": "Maize",
+    "kannadaName": "ಮೆಕ್ಕೆಜೋಳ",
     "source": "ml",
     "seasons": ["kharif", "rabi", "zaid"],
     "waterDemand": "moderate",
@@ -25,6 +27,7 @@
   },
   "chickpea": {
     "displayName": "Chickpea",
+    "kannadaName": "ಕಡಲೆ",
     "source": "ml",
     "seasons": ["rabi"],
     "waterDemand": "low",
@@ -37,6 +40,7 @@
   },
   "kidneybeans": {
     "displayName": "Kidney Beans",
+    "kannadaName": "ರಾಜ್ಮಾ",
     "source": "ml",
     "seasons": ["kharif", "rabi"],
     "waterDemand": "moderate",
@@ -49,6 +53,7 @@
   },
   "pigeonpeas": {
     "displayName": "Pigeonpea",
+    "kannadaName": "ತೊಗರಿ",
     "source": "ml",
     "seasons": ["kharif"],
     "waterDemand": "low",
@@ -61,6 +66,7 @@
   },
   "mothbeans": {
     "displayName": "Moth Bean",
+    "kannadaName": "ಮಡಿಕೆ ಕಾಳು",
     "source": "ml",
     "seasons": ["kharif"],
     "waterDemand": "low",
@@ -73,6 +79,7 @@
   },
   "mungbean": {
     "displayName": "Mungbean (Green Gram)",
+    "kannadaName": "ಹೆಸರು ಕಾಳು",
     "source": "ml",
     "seasons": ["kharif", "zaid"],
     "waterDemand": "low",
@@ -85,6 +92,7 @@
   },
   "blackgram": {
     "displayName": "Blackgram",
+    "kannadaName": "ಉದ್ದು",
     "source": "ml",
     "seasons": ["kharif", "zaid", "rabi"],
     "waterDemand": "low",
@@ -97,6 +105,7 @@
   },
   "lentil": {
     "displayName": "Lentil",
+    "kannadaName": "ಮಸೂರ ಕಾಳು",
     "source": "ml",
     "seasons": ["rabi"],
     "waterDemand": "low",
@@ -109,6 +118,7 @@
   },
   "pomegranate": {
     "displayName": "Pomegranate",
+    "kannadaName": "ದಾಳಿಂಬೆ",
     "source": "ml",
     "seasons": ["perennial"],
     "waterDemand": "low",
@@ -121,6 +131,7 @@
   },
   "banana": {
     "displayName": "Banana",
+    "kannadaName": "ಬಾಳೆ",
     "source": "ml",
     "seasons": ["perennial"],
     "waterDemand": "high",
@@ -133,6 +144,7 @@
   },
   "mango": {
     "displayName": "Mango",
+    "kannadaName": "ಮಾವು",
     "source": "ml",
     "seasons": ["perennial"],
     "waterDemand": "moderate",
@@ -145,6 +157,7 @@
   },
   "grapes": {
     "displayName": "Grapes",
+    "kannadaName": "ದ್ರಾಕ್ಷಿ",
     "source": "ml",
     "seasons": ["perennial"],
     "waterDemand": "moderate",
@@ -157,6 +170,7 @@
   },
   "watermelon": {
     "displayName": "Watermelon",
+    "kannadaName": "ಕಲ್ಲಂಗಡಿ",
     "source": "ml",
     "seasons": ["zaid", "kharif"],
     "waterDemand": "moderate",
@@ -169,6 +183,7 @@
   },
   "muskmelon": {
     "displayName": "Muskmelon",
+    "kannadaName": "ಕರಬೂಜ",
     "source": "ml",
     "seasons": ["zaid"],
     "waterDemand": "moderate",
@@ -181,6 +196,7 @@
   },
   "apple": {
     "displayName": "Apple",
+    "kannadaName": "ಸೇಬು",
     "source": "ml",
     "seasons": ["perennial"],
     "waterDemand": "moderate",
@@ -193,6 +209,7 @@
   },
   "orange": {
     "displayName": "Mandarin / Orange",
+    "kannadaName": "ಕಿತ್ತಳೆ",
     "source": "ml",
     "seasons": ["perennial"],
     "waterDemand": "moderate",
@@ -205,6 +222,7 @@
   },
   "papaya": {
     "displayName": "Papaya",
+    "kannadaName": "ಪಪ್ಪಾಯಿ",
     "source": "ml",
     "seasons": ["perennial"],
     "waterDemand": "moderate",
@@ -217,6 +235,7 @@
   },
   "coconut": {
     "displayName": "Coconut",
+    "kannadaName": "ತೆಂಗು",
     "source": "ml",
     "seasons": ["perennial"],
     "waterDemand": "high",
@@ -229,6 +248,7 @@
   },
   "cotton": {
     "displayName": "Cotton",
+    "kannadaName": "ಹತ್ತಿ",
     "source": "ml",
     "seasons": ["kharif"],
     "waterDemand": "moderate",
@@ -241,6 +261,7 @@
   },
   "jute": {
     "displayName": "Jute",
+    "kannadaName": "ಸೆಣಬು",
     "source": "ml",
     "seasons": ["kharif"],
     "waterDemand": "high",
@@ -253,6 +274,7 @@
   },
   "coffee": {
     "displayName": "Coffee",
+    "kannadaName": "ಕಾಫಿ",
     "source": "ml",
     "seasons": ["perennial"],
     "waterDemand": "high",
@@ -265,6 +287,7 @@
   },
   "wheat": {
     "displayName": "Wheat",
+    "kannadaName": "ಗೋಧಿ",
     "source": "icar",
     "seasons": ["rabi"],
     "waterDemand": "moderate",
@@ -286,6 +309,7 @@
   },
   "mustard": {
     "displayName": "Mustard",
+    "kannadaName": "ಸಾಸಿವೆ",
     "source": "icar",
     "seasons": ["rabi"],
     "waterDemand": "low",
@@ -307,6 +331,7 @@
   },
   "soyabean": {
     "displayName": "Soyabean",
+    "kannadaName": "ಸೋಯಾ ಅವರೆ",
     "source": "icar",
     "seasons": ["kharif"],
     "waterDemand": "moderate",
@@ -328,6 +353,7 @@
   },
   "groundnut": {
     "displayName": "Groundnut",
+    "kannadaName": "ನೆಲಗಡಲೆ",
     "source": "icar",
     "seasons": ["kharif", "rabi", "zaid"],
     "waterDemand": "low",
@@ -349,6 +375,7 @@
   },
   "bajra": {
     "displayName": "Pearl Millet",
+    "kannadaName": "ಸಜ್ಜೆ",
     "source": "icar",
     "seasons": ["kharif", "zaid"],
     "waterDemand": "low",
@@ -370,6 +397,7 @@
   },
   "jowar": {
     "displayName": "Sorghum",
+    "kannadaName": "ಜೋಳ",
     "source": "icar",
     "seasons": ["kharif", "rabi"],
     "waterDemand": "low",
@@ -391,6 +419,7 @@
   },
   "ragi": {
     "displayName": "Finger Millet",
+    "kannadaName": "ರಾಗಿ",
     "source": "icar",
     "seasons": ["kharif", "rabi"],
     "waterDemand": "low",
@@ -412,6 +441,7 @@
   },
   "sugarcane": {
     "displayName": "Sugarcane",
+    "kannadaName": "ಕಬ್ಬು",
     "source": "icar",
     "seasons": ["perennial"],
     "waterDemand": "high",
@@ -433,6 +463,7 @@
   },
   "potato": {
     "displayName": "Potato",
+    "kannadaName": "ಆಲೂಗಡ್ಡೆ",
     "source": "icar",
     "seasons": ["rabi"],
     "waterDemand": "moderate",
@@ -454,6 +485,7 @@
   },
   "onion": {
     "displayName": "Onion",
+    "kannadaName": "ಈರುಳ್ಳಿ",
     "source": "icar",
     "seasons": ["rabi", "kharif"],
     "waterDemand": "moderate",
@@ -475,6 +507,7 @@
   },
   "tomato": {
     "displayName": "Tomato",
+    "kannadaName": "ಟೊಮೆಟೊ",
     "source": "icar",
     "seasons": ["rabi", "kharif", "zaid"],
     "waterDemand": "moderate",
@@ -496,6 +529,7 @@
   },
   "barley": {
     "displayName": "Barley",
+    "kannadaName": "ಜವೆಗೋಧಿ",
     "source": "icar",
     "seasons": ["rabi"],
     "waterDemand": "low",
@@ -517,6 +551,7 @@
   },
   "sesame": {
     "displayName": "Sesame",
+    "kannadaName": "ಎಳ್ಳು",
     "source": "icar",
     "seasons": ["kharif", "zaid"],
     "waterDemand": "low",
@@ -538,6 +573,7 @@
   },
   "sunflower": {
     "displayName": "Sunflower",
+    "kannadaName": "ಸೂರ್ಯಕಾಂತಿ",
     "source": "icar",
     "seasons": ["kharif", "rabi", "zaid"],
     "waterDemand": "low",
@@ -559,6 +595,7 @@
   },
   "peas": {
     "displayName": "Field / Green Pea",
+    "kannadaName": "ಬಟಾಣಿ",
     "source": "icar",
     "seasons": ["rabi"],
     "waterDemand": "low",
@@ -580,6 +617,7 @@
   },
   "turmeric": {
     "displayName": "Turmeric",
+    "kannadaName": "ಅರಿಶಿನ",
     "source": "icar",
     "seasons": ["kharif", "perennial"],
     "waterDemand": "high",

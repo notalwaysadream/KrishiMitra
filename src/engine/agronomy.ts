@@ -21,6 +21,7 @@ interface IcarProfile {
 
 interface CropEntry {
   displayName: string;
+  kannadaName: string;
   source: "ml" | "icar";
   seasons: string[];
   waterDemand: "low" | "moderate" | "high";
@@ -325,6 +326,7 @@ export function rankCropsWithAgronomy(
     results.push({
       cropId,
       displayName: info.displayName,
+      kannadaName: info.kannadaName,
       source: info.source,
       mlProbability: rawProb,
       finalScore: rawComposite,

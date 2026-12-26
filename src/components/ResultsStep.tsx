@@ -156,7 +156,8 @@ export function ResultsStep({
                       #{index + 1}
                     </span>
                     <h3 className="text-base font-semibold text-[#16211D] sm:text-lg">
-                      {crop.displayName}
+                      {crop.displayName}{" "}
+                      <span className="font-medium">({crop.kannadaName})</span>
                     </h3>
                     <span
                       className={`rounded-full border px-2 py-0.5 text-[11px] font-medium ${tierBadgeClass(

@@ -47,8 +47,8 @@ export function PrintReport({
           <div key={crop.cropId} className="print-card rounded p-2.5">
             <div className="flex items-center justify-between font-semibold">
               <span>
-                #{idx + 1} {crop.displayName} ({crop.fitTier} •{" "}
-                {crop.source === "ml" ? "ML + ICAR" : "ICAR Fit"} • {crop.durationDays})
+                #{idx + 1} {crop.displayName} ({crop.kannadaName}) — {crop.fitTier} •{" "}
+                {crop.source === "ml" ? "ML + ICAR" : "ICAR Fit"} • {crop.durationDays}
               </span>
               <span className="font-mono">{crop.finalScore}%</span>
             </div>

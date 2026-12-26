@@ -95,6 +95,7 @@ export interface ParameterDiagnostic {
 export interface CropRecommendation {
   cropId: string;
   displayName: string;
+  kannadaName: string;
   source: "ml" | "icar";
   mlProbability: number;
   finalScore: number;

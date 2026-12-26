@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import metadata from "../../public/models/model_metadata.json";
+import cropAgronomy from "../data/crop_agronomy.json";
 import { getRegionalClimate, rankCropsWithAgronomy } from "../engine/agronomy";
 import { evaluateSoilHealth } from "../engine/soilHealth";
 import { buildModelFeatureVector, calibrateShcNutrient } from "../engine/unitCalibrator";
@@ -199,5 +200,34 @@ describe("rankCropsWithAgronomy", () => {
     const barley = ranked.find((r) => r.cropId === "barley");
     expect(barley).toBeDefined();
     expect(barley?.reasons.some((r) => r.includes("moderately saline"))).toBe(true);
+  });
+
+  it("includes authentic Kannada script names for all 38 crops and in recommendations", () => {
+    const entries = Object.entries(cropAgronomy);
+    expect(entries).toHaveLength(38);
+
+    for (const [, entry] of entries) {
+      expect(entry.kannadaName).toBeTruthy();
+      expect(entry.kannadaName).toMatch(/[\u0C80-\u0CFF]/);
+      expect(entry.kannadaName).not.toMatch(/[A-Za-z]/);
+    }
+
+    const ranked = rankCropsWithAgronomy(
+      { rice: 0.4, ragi: 0.35, pigeonpeas: 0.25 },
+      BASE_SHC,
+      {
+        ...BASE_CONTEXT,
+        state: "Karnataka",
+        district: "Hassan",
+        season: "kharif",
+      },
+      "semi_arid_peninsular",
+      { temperature: 24, humidity: 78, rainfall: 140 }
+    );
+
+    for (const rec of ranked) {
+      expect(rec.kannadaName).toBeTruthy();
+      expect(rec.kannadaName).toMatch(/[\u0C80-\u0CFF]/);
+    }
   });
 });
